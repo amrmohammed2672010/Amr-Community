@@ -1,0 +1,155 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  direction: ltr;
+  background-color: #222;
+}
+
+.top-bar {
+  width: 100%;
+  height: 60px;
+  background-color: #1A1950;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.top-bar .logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.top-bar ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.top-bar ul li {
+  margin-left: 20px;
+}
+
+.top-bar ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.top-bar ul li a:hover {
+  color: #1abc9c;
+}
+
+.post {
+  background-color: #383941;
+  width: 100%;
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 15px;
+  border-radius: 0px;
+  box-sizing: border-box;
+}
+
+.user-name {
+  color: #1abc9c;
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.description {
+  color: #eee;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.photos-videos {
+  max-height: 400px;
+}
+
+.photos-videos img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  background-color: black;
+}
+
+.photos-videos video {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.likes {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.likes button {
+  background-color: transparent;
+  border: 1px solid #1abc9c;
+  color: #1abc9c;
+  padding: 6px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.likes button:hover {
+  background-color: #1abc9c;
+  color: #222;
+}
+
+.popup {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+}
+
+
+.popup-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  width: 350px;
+  padding: 20px;
+  border-radius: 0; /* حواف حادة */
+}
+
+.close {
+  position: absolute;
+  top: 5px;
+  right: 8px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.make-post {
+  background-color: #383941;
+  width: 100%;
+  max-width: 700px; 
+  margin: 20px auto;
+  padding: 15px;  
+  border-radius: 0px;
+  box-sizing: border-box;
+}
+
+.make-post a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 10px;
+  direction: ltr;
+}

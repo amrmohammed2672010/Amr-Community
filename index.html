@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Welcome</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="top-bar">
+    <div class="logo">Amr Community</div>
+      <ul>
+        <li><a href="https://api.whatsapp.com/send/?phone=201091697105&text=Hello&type=phone_number&app_absent=0">Communicate with me (Whatsapp)</a></li>
+      </ul>
+    </div>
+  </div>
+  
+  <div class="make-post" id="make-post">
+    <center>
+      <a href="javascript:void(0)" onclick="openPopup()">Make post</a>
+      <a href="javascript:void(0)" onclick="openPopup2()">Make account</a>
+      <a href="javascript:void(0)" onclick="openPopup3()">Login</a>
+    </center>
+    <div id="popup" class="popup">
+      <div class="popup-content">
+        <span class="close" onclick="closePopup()">×</span>
+        <h3>Description</h3>
+        <input type="text" id="description-js">
+        <button onclick="submitPost()">Submit</button>
+      </div>
+    </div>
+    <div id="popup2" class="popup">
+      <div class="popup-content">
+        <span class="close" onclick="closePopup2()">×</span>
+        <h3>User Name</h3>
+        <input type="text" id="user-name">
+        <p>Password</p>
+        <input type="password" id="password">
+        <button onclick="submitAccount()">Submit</button>
+      </div>
+    </div>
+    <div id="popup3" class="popup">
+      <div class="popup-content">
+        <span class="close" onclick="closePopup3()">×</span>
+        <h3>User Name</h3>
+        <input type="text" id="user-name-login">
+        <p>Password</p>
+        <input type="password" id="password-login">
+        <button onclick="login()">Submit</button>
+      </div>
+    </div>
+  </div>
+  
+  <div id="posts">
+      
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
